@@ -1,0 +1,17 @@
+# Syntax Coloring Map For ModbusRTU
+
+# Datatypes (KEYWORD1)
+ModbusRTU	KEYWORD1
+
+# Methods and Functions (KEYWORD2)
+setSlaveId	KEYWORD2
+getSlaveId	KEYWORD2
+config	KEYWORD2
+task	KEYWORD2
+isTransmitting	KEYWORD2
+
+# Constants (LITERAL1)
+MB_PARITY_NONE	LITERAL1
+MB_PARITY_EVEN	LITERAL1
+MB_PARITY_ODD	LITERAL1
+MODBUSRTU_RX_BUFFER_SIZE	LITERAL1
